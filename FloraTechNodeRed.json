@@ -1,0 +1,455 @@
+[
+    {
+        "id": "6e71587ccb460726",
+        "type": "telegram receiver",
+        "z": "26620d288501706f",
+        "name": "📩 Receber Telegram",
+        "bot": "270747566e79d7a4",
+        "saveDataDir": "",
+        "filterCommands": false,
+        "hasinput": false,
+        "inputs": 0,
+        "handleallupdates": false,
+        "handleprocessupdates": false,
+        "x": 100,
+        "y": 100,
+        "wires": [
+            [
+                "bad238c2bc10c74c"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "bad238c2bc10c74c",
+        "type": "function",
+        "z": "26620d288501706f",
+        "name": "01 | Roteador",
+        "func": "const p = msg.payload;\nconst chatId = p.chatId;\nflow.set('chatId_last', chatId);\nmsg.chatId = chatId;\n\nif (!p || !p.type) return null;\n\nif (p.type === 'voice' || p.type === 'audio') {\n    msg.fileId = p.content;\n    msg.ehAudio = true;\n    node.status({fill:'blue', shape:'dot', text:'áudio'});\n    return [null, msg];\n}\n\nconst texto = (p.content || '').trim();\nif (!texto) return null;\n\nmsg.textoUsuario = texto;\nmsg.ehAudio = false;\nnode.status({fill:'green', shape:'dot', text: texto.substring(0,15)});\nreturn [msg, null];",
+        "outputs": 2,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 290,
+        "y": 100,
+        "wires": [
+            [
+                "013e4428e122020d"
+            ],
+            [
+                "17fa7839b253b7a1"
+            ]
+        ]
+    },
+    {
+        "id": "013e4428e122020d",
+        "type": "function",
+        "z": "26620d288501706f",
+        "name": "02T | Prep Watson Texto",
+        "func": "const chatId = msg.chatId;\nmsg.payload = msg.textoUsuario;\n\n// Recupera sessão salva do Watson para manter contexto da conversa\nconst sessId = flow.get('watson_sess_' + chatId);\nconst ctx    = flow.get('watson_ctx_'  + chatId);\n\nif (sessId) {\n    msg.params = { session_id: sessId };\n} else {\n    msg.params = {};\n}\n\nif (ctx) {\n    msg.context = ctx;\n}\n\nnode.status({fill:'green', shape:'ring', text: (msg.textoUsuario||'').substring(0,20)});\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 510,
+        "y": 60,
+        "wires": [
+            [
+                "0abb4ba99f3f4f68"
+            ]
+        ]
+    },
+    {
+        "id": "17fa7839b253b7a1",
+        "type": "function",
+        "z": "26620d288501706f",
+        "name": "02A | Get File URL",
+        "func": "msg.payload = { file_id: msg.fileId };\nmsg.method = 'GET';\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 510,
+        "y": 160,
+        "wires": [
+            [
+                "22c12dad13fadf72"
+            ]
+        ]
+    },
+    {
+        "id": "22c12dad13fadf72",
+        "type": "http request",
+        "z": "26620d288501706f",
+        "name": "GET getFile",
+        "method": "GET",
+        "ret": "obj",
+        "paytoqs": "query",
+        "url": "https://api.telegram.org/bot8988546274:AAHXR-k0JwYN9jQoG7OdoCcbES5oHMvxoQQ/getFile",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 710,
+        "y": 160,
+        "wires": [
+            [
+                "aaf29a8a484ad436"
+            ]
+        ]
+    },
+    {
+        "id": "aaf29a8a484ad436",
+        "type": "function",
+        "z": "26620d288501706f",
+        "name": "03A | Build Download URL",
+        "func": "if (!msg.payload || !msg.payload.ok) { node.error('getFile falhou'); return null; }\nconst TOKEN = '8988546274:AAHXR-k0JwYN9jQoG7OdoCcbES5oHMvxoQQ';\nconst fp = msg.payload.result.file_path;\nmsg.url = 'https://api.telegram.org/file/bot' + TOKEN + '/' + fp;\nmsg.method = 'GET';\nmsg.payload = {};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 930,
+        "y": 160,
+        "wires": [
+            [
+                "debb71f7e58c1fb8"
+            ]
+        ]
+    },
+    {
+        "id": "debb71f7e58c1fb8",
+        "type": "http request",
+        "z": "26620d288501706f",
+        "name": "GET Download Áudio",
+        "method": "use",
+        "ret": "bin",
+        "paytoqs": "ignore",
+        "url": "",
+        "x": 1130,
+        "y": 160,
+        "wires": [
+            [
+                "7159e06f580f9566"
+            ]
+        ]
+    },
+    {
+        "id": "7159e06f580f9566",
+        "type": "function",
+        "z": "26620d288501706f",
+        "name": "04A | Prep STT",
+        "func": "if (!msg.payload || msg.payload.length === 0) { node.error('Buffer vazio'); return null; }\nnode.status({fill:'blue',shape:'dot',text:msg.payload.length+' bytes'});\nreturn msg;",
+        "outputs": 1,
+        "x": 1330,
+        "y": 160,
+        "wires": [
+            [
+                "457f4f96e42688c7"
+            ]
+        ]
+    },
+    {
+        "id": "457f4f96e42688c7",
+        "type": "watson-speech-to-text",
+        "z": "26620d288501706f",
+        "name": "🎤 STT pt-BR",
+        "alternatives": "",
+        "speakerlabels": false,
+        "smartformatting": false,
+        "lang": "pt-BR",
+        "langhidden": "pt-BR",
+        "langcustom": "NoCustomisationSetting",
+        "langcustomhidden": "",
+        "custom-weight": "",
+        "band": "BroadbandModel",
+        "bandhidden": "",
+        "keywords": "",
+        "keywords-threshold": "",
+        "word-confidence": false,
+        "apikey": "hr_2bF8SRe4Mf6_0nUXlGNs-kS946r_4rRDi4XdAAknz",
+        "payload-response": true,
+        "streaming-mode": false,
+        "streaming-mute": false,
+        "auto-connect": false,
+        "discard-listening": false,
+        "disable-precheck": false,
+        "service-endpoint": "https://api.us-south.speech-to-text.watson.cloud.ibm.com/instances/8ec78111-edb4-4f8c-8c5f-f316898c56b4",
+        "x": 1510,
+        "y": 160,
+        "wires": [
+            [
+                "93bb3a5f6fb8a68b"
+            ]
+        ]
+    },
+    {
+        "id": "93bb3a5f6fb8a68b",
+        "type": "function",
+        "z": "26620d288501706f",
+        "name": "05A | Extrair Transcrição",
+        "func": "// Com payload-response=true no STT, a transcricao vem em msg.payload como string\nlet texto = '';\nif (typeof msg.payload === 'string') {\n    texto = msg.payload;\n} else if (msg.transcription) {\n    texto = msg.transcription;\n} else if (msg.payload && msg.payload[0] && msg.payload[0].alternatives) {\n    texto = msg.payload[0].alternatives[0].transcript || '';\n} else if (msg.payload && msg.payload.results && msg.payload.results[0]) {\n    texto = msg.payload.results[0].alternatives[0].transcript || '';\n}\n\nmsg.textoUsuario = texto.trim() || 'nao entendi o audio';\nmsg.payload = msg.textoUsuario;\nmsg.ehAudio = true;\n\n// Recupera sessão salva do Watson para manter contexto da conversa\nconst chatId = msg.chatId;\nconst sessId = flow.get('watson_sess_' + chatId);\nconst ctx    = flow.get('watson_ctx_'  + chatId);\n\nif (sessId) {\n    msg.params = { session_id: sessId };\n} else {\n    msg.params = {};\n}\n\nif (ctx) {\n    msg.context = ctx;\n}\n\nnode.status({fill:'green', shape:'dot', text: msg.textoUsuario.substring(0,20)});\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1710,
+        "y": 160,
+        "wires": [
+            [
+                "0abb4ba99f3f4f68"
+            ]
+        ]
+    },
+    {
+        "id": "0abb4ba99f3f4f68",
+        "type": "watson-assistant-v2",
+        "z": "26620d288501706f",
+        "name": "FloraTechBot",
+        "service-endpoint": "https://api.us-south.assistant.watson.cloud.ibm.com/instances/17b1816c-9ace-4e29-9af9-9b91c042aacf",
+        "assistant_id": "1d208d23-babf-4f20-aedd-ac8982967347",
+        "debug": false,
+        "restart": false,
+        "return_context": true,
+        "alternate_intents": false,
+        "multisession": true,
+        "timeout": "",
+        "optout-learning": false,
+        "persist-session-id": false,
+        "x": 700,
+        "y": 280,
+        "wires": [
+            [
+                "706c76cf00360284"
+            ]
+        ]
+    },
+    {
+        "id": "706c76cf00360284",
+        "type": "function",
+        "z": "26620d288501706f",
+        "name": "06 | Extrair Resposta Watson",
+        "func": "const cid = msg.chatId || flow.get('chatId_last');\nconst r = msg.payload;\nif (r && r.context) flow.set('watson_ctx_'+cid, r.context);\nif (r && r.session_id) flow.set('watson_sess_'+cid, r.session_id);\nlet resposta = 'Desculpe, não entendi.';\nif (r && r.output && r.output.generic && r.output.generic.length > 0) {\n    const blocos = r.output.generic.filter(b => b.response_type === 'text');\n    if (blocos.length > 0) resposta = blocos.map(b => b.text).join('\\n');\n}\nmsg.textoResposta = resposta;\nmsg.chatId = cid;\nnode.status({fill:'green',shape:'dot',text:resposta.substring(0,20)});\nreturn msg;",
+        "outputs": 1,
+        "x": 970,
+        "y": 280,
+        "wires": [
+            [
+                "5d4589548823f0c3"
+            ]
+        ]
+    },
+    {
+        "id": "5d4589548823f0c3",
+        "type": "switch",
+        "z": "26620d288501706f",
+        "name": "Era áudio?",
+        "property": "ehAudio",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "true",
+                "vt": "bool"
+            },
+            {
+                "t": "else"
+            }
+        ],
+        "checkall": "true",
+        "outputs": 2,
+        "x": 1190,
+        "y": 280,
+        "wires": [
+            [
+                "2a154dec7a396c08"
+            ],
+            [
+                "5a21c7630f7c1d77"
+            ]
+        ]
+    },
+    {
+        "id": "2a154dec7a396c08",
+        "type": "function",
+        "z": "26620d288501706f",
+        "name": "07A | Prep TTS",
+        "func": "msg.payload = msg.textoResposta;\nreturn msg;",
+        "outputs": 1,
+        "x": 1390,
+        "y": 240,
+        "wires": [
+            [
+                "855d7c660dbc5aa4"
+            ]
+        ]
+    },
+    {
+        "id": "855d7c660dbc5aa4",
+        "type": "watson-text-to-speech",
+        "z": "26620d288501706f",
+        "name": "🔊 TTS Isabela",
+        "lang": "pt-BR",
+        "langhidden": "pt-BR",
+        "langcustom": "NoCustomisationSetting",
+        "langcustomhidden": "",
+        "voice": "pt-BR_IsabelaV3Voice",
+        "voicehidden": "pt-BR_IsabelaV3Voice",
+        "format": "audio/ogg;codecs=opus",
+        "apikey": "pUrytttC_E8TkHOSt8KA_oSq8bvNKgr9fi8Ac89b-N9r",
+        "payload-response": true,
+        "service-endpoint": "https://api.us-south.text-to-speech.watson.cloud.ibm.com/instances/ea99b6a1-c0ab-4cc2-871c-6f9be3859f47",
+        "x": 1570,
+        "y": 240,
+        "wires": [
+            [
+                "dcb5fd84a1b4d551"
+            ]
+        ]
+    },
+    {
+        "id": "dcb5fd84a1b4d551",
+        "type": "function",
+        "z": "26620d288501706f",
+        "name": "08A | Montar sendVoice HTTP",
+        "func": "// TTS com payload-response=true coloca audio em msg.payload\nvar buf = null;\nif (Buffer.isBuffer(msg.payload)) {\n    buf = msg.payload;\n} else if (msg.speech && Buffer.isBuffer(msg.speech)) {\n    buf = msg.speech;\n}\n\nif (!buf || buf.length === 0) {\n    node.warn('Buffer vazio, enviando texto');\n    msg.payload = {\n        chatId: msg.chatId,\n        type: 'message',\n        content: msg.textoResposta\n    };\n    return [null, msg];\n}\n\nnode.status({fill:'blue', shape:'dot', text: buf.length + ' bytes'});\n\nvar TOKEN = '8988546274:AAHXR-k0JwYN9jQoG7OdoCcbES5oHMvxoQQ';\nvar boundary = 'TGBoundary' + Date.now();\nvar chatId = String(msg.chatId);\nvar caption = (msg.textoResposta || '').substring(0, 200);\n\nvar p1 = '--' + boundary + '\\r\\n'\n       + 'Content-Disposition: form-data; name=\"chat_id\"\\r\\n\\r\\n'\n       + chatId + '\\r\\n';\n\nvar p2 = '--' + boundary + '\\r\\n'\n       + 'Content-Disposition: form-data; name=\"caption\"\\r\\n\\r\\n'\n       + caption + '\\r\\n';\n\nvar p3 = '--' + boundary + '\\r\\n'\n       + 'Content-Disposition: form-data; name=\"voice\"; filename=\"voice.ogg\"\\r\\n'\n       + 'Content-Type: audio/ogg\\r\\n\\r\\n';\n\nvar pEnd = '\\r\\n--' + boundary + '--\\r\\n';\n\nvar multipart = Buffer.concat([\n    Buffer.from(p1, 'utf8'),\n    Buffer.from(p2, 'utf8'),\n    Buffer.from(p3, 'utf8'),\n    buf,\n    Buffer.from(pEnd, 'utf8')\n]);\n\nmsg.url = 'https://api.telegram.org/bot' + TOKEN + '/sendVoice';\nmsg.method = 'POST';\nmsg.payload = multipart;\nmsg.headers = {'Content-Type': 'multipart/form-data; boundary=' + boundary};\n\nreturn [msg, null];\n",
+        "outputs": 2,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1790,
+        "y": 240,
+        "wires": [
+            [
+                "ac2121d9eb5db1ab"
+            ],
+            [
+                "873f53441d19898f"
+            ]
+        ]
+    },
+    {
+        "id": "ac2121d9eb5db1ab",
+        "type": "http request",
+        "z": "26620d288501706f",
+        "name": "POST sendVoice",
+        "method": "use",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "",
+        "x": 2010,
+        "y": 220,
+        "wires": [
+            [
+                "f91baaf3ae2dd36b"
+            ]
+        ]
+    },
+    {
+        "id": "f91baaf3ae2dd36b",
+        "type": "function",
+        "z": "26620d288501706f",
+        "name": "✅ Debug Voz",
+        "func": "node.warn('sendVoice result: ' + JSON.stringify(msg.payload));\nreturn msg;",
+        "outputs": 1,
+        "x": 2190,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5a21c7630f7c1d77",
+        "type": "function",
+        "z": "26620d288501706f",
+        "name": "07T | Montar Texto",
+        "func": "msg.payload = {\n    chatId: msg.chatId,\n    type: 'message',\n    content: msg.textoResposta\n};\nreturn msg;",
+        "outputs": 1,
+        "x": 1390,
+        "y": 320,
+        "wires": [
+            [
+                "873f53441d19898f"
+            ]
+        ]
+    },
+    {
+        "id": "873f53441d19898f",
+        "type": "telegram sender",
+        "z": "26620d288501706f",
+        "name": "📤 Enviar Telegram",
+        "bot": "270747566e79d7a4",
+        "haserroroutput": false,
+        "outputs": 1,
+        "x": 1610,
+        "y": 320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "441117dbb5ce7039",
+        "type": "debug",
+        "z": "26620d288501706f",
+        "name": "DEBUG",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "complete": "true",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 290,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "270747566e79d7a4",
+        "type": "telegram bot",
+        "botname": "Flora_TechBot",
+        "usernames": "",
+        "chatids": "",
+        "baseapiurl": "",
+        "testenvironment": false,
+        "updatemode": "polling",
+        "pollinterval": 300,
+        "usesocks": false,
+        "sockshost": "",
+        "socksprotocol": "socks5",
+        "socksport": 6667,
+        "socksusername": "anonymous",
+        "sockspassword": "",
+        "bothost": "",
+        "botpath": "",
+        "localbothost": "0.0.0.0",
+        "localbotport": 8443,
+        "publicbotport": 8443,
+        "privatekey": "",
+        "certificate": "",
+        "useselfsignedcertificate": false,
+        "sslterminated": false,
+        "verboselogging": false
+    },
+    {
+        "id": "b1654a504007b045",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-contrib-telegrambot": "17.1.3",
+            "node-red-node-watson": "0.10.3"
+        }
+    }
+]

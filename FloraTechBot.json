@@ -1,0 +1,1529 @@
+{
+  "intents": [
+    {
+      "intent": "ajuda",
+      "examples": [
+        {
+          "text": "6"
+        },
+        {
+          "text": "ajuda"
+        },
+        {
+          "text": "como funciona"
+        },
+        {
+          "text": "como usar"
+        },
+        {
+          "text": "help"
+        },
+        {
+          "text": "instruções"
+        },
+        {
+          "text": "me ajude"
+        },
+        {
+          "text": "não entendi"
+        },
+        {
+          "text": "não sei o que fazer"
+        },
+        {
+          "text": "opção 6"
+        },
+        {
+          "text": "o que devo digitar"
+        },
+        {
+          "text": "pode me explicar"
+        },
+        {
+          "text": "preciso de ajuda"
+        },
+        {
+          "text": "suporte"
+        }
+      ],
+      "description": "Usuário pede ajuda"
+    },
+    {
+      "intent": "consultar_chuva",
+      "examples": [
+        {
+          "text": "1"
+        },
+        {
+          "text": "chuva em Campinas"
+        },
+        {
+          "text": "como está a chuva em São Paulo"
+        },
+        {
+          "text": "como estão as chuvas no Pantanal"
+        },
+        {
+          "text": "como está o clima chuvoso na região"
+        },
+        {
+          "text": "dados de chuva"
+        },
+        {
+          "text": "está chovendo em Recife"
+        },
+        {
+          "text": "índice de chuva no Amazonas"
+        },
+        {
+          "text": "informação sobre precipitação"
+        },
+        {
+          "text": "opção 1"
+        },
+        {
+          "text": "precipitação na Região Sul"
+        },
+        {
+          "text": "previsão de chuva para Manaus"
+        },
+        {
+          "text": "quanto choveu no Cerrado"
+        },
+        {
+          "text": "quero saber sobre chuvas"
+        },
+        {
+          "text": "quero ver chuvas"
+        },
+        {
+          "text": "tem chuva prevista para o interior de SP"
+        },
+        {
+          "text": "vai chover no Nordeste"
+        },
+        {
+          "text": "volume de chuva em Mato Grosso"
+        }
+      ],
+      "description": "Usuário quer saber sobre índice de chuvas em uma região"
+    },
+    {
+      "intent": "consultar_queimadas",
+      "examples": [
+        {
+          "text": "2"
+        },
+        {
+          "text": "alerta de fogo"
+        },
+        {
+          "text": "alerta de queimada na Região Norte"
+        },
+        {
+          "text": "focos de incêndio no Amazonas"
+        },
+        {
+          "text": "focos de queimada no Brasil"
+        },
+        {
+          "text": "há fogo no bioma"
+        },
+        {
+          "text": "há queimadas no Pantanal"
+        },
+        {
+          "text": "incêndios florestais"
+        },
+        {
+          "text": "incêndios no Nordeste"
+        },
+        {
+          "text": "monitoramento de incêndios"
+        },
+        {
+          "text": "opção 2"
+        },
+        {
+          "text": "qual o nível de risco de queimadas"
+        },
+        {
+          "text": "queimadas hoje"
+        },
+        {
+          "text": "queimadas no Cerrado"
+        },
+        {
+          "text": "quero ver queimadas"
+        },
+        {
+          "text": "risco de incêndio em São Paulo"
+        },
+        {
+          "text": "situação das queimadas"
+        },
+        {
+          "text": "tem queimadas em Mato Grosso"
+        }
+      ],
+      "description": "Usuário quer saber sobre alertas de queimadas em uma região"
+    },
+    {
+      "intent": "despedida",
+      "examples": [
+        {
+          "text": "6"
+        },
+        {
+          "text": "adeus"
+        },
+        {
+          "text": "até"
+        },
+        {
+          "text": "até a próxima"
+        },
+        {
+          "text": "até logo"
+        },
+        {
+          "text": "até mais"
+        },
+        {
+          "text": "encerrar"
+        },
+        {
+          "text": "encerrar conversa"
+        },
+        {
+          "text": "fechar"
+        },
+        {
+          "text": "fim"
+        },
+        {
+          "text": "finalizar"
+        },
+        {
+          "text": "finalizar atendimento"
+        },
+        {
+          "text": "não preciso de ajuda"
+        },
+        {
+          "text": "obrigado até mais"
+        },
+        {
+          "text": "quero sair"
+        },
+        {
+          "text": "sair"
+        },
+        {
+          "text": "tchau"
+        }
+      ],
+      "description": "Usuário se despede do chatbot"
+    },
+    {
+      "intent": "dicas_prevencao",
+      "examples": [
+        {
+          "text": "3"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "como ajudar a prevenir queimadas"
+        },
+        {
+          "text": "como economizar água"
+        },
+        {
+          "text": "como economizar recursos naturais"
+        },
+        {
+          "text": "como evitar queimadas"
+        },
+        {
+          "text": "como me proteger do clima extremo"
+        },
+        {
+          "text": "como reduzir o risco de incêndio"
+        },
+        {
+          "text": "consciência ambiental"
+        },
+        {
+          "text": "cuidados com o meio ambiente"
+        },
+        {
+          "text": "dicas"
+        },
+        {
+          "text": "dicas ambientais"
+        },
+        {
+          "text": "dicas de prevenção"
+        },
+        {
+          "text": "ideias"
+        },
+        {
+          "text": "opção 4"
+        },
+        {
+          "text": "o que fazer em época de seca"
+        },
+        {
+          "text": "prevenção de incêndios"
+        },
+        {
+          "text": "quero dicas"
+        },
+        {
+          "text": "sustentabilidade"
+        }
+      ],
+      "description": "Usuário quer dicas de prevenção ambiental"
+    },
+    {
+      "intent": "impactos_ambientais",
+      "examples": [
+        {
+          "text": "5"
+        },
+        {
+          "text": "como as chuvas afetam o meio ambiente"
+        },
+        {
+          "text": "como as queimadas afetam o clima"
+        },
+        {
+          "text": "consequências das queimadas"
+        },
+        {
+          "text": "danos causados pelos incêndios"
+        },
+        {
+          "text": "desmatamento e queimadas"
+        },
+        {
+          "text": "efeitos da seca"
+        },
+        {
+          "text": "efeitos das queimadas na saúde"
+        },
+        {
+          "text": "fauna e flora afetadas"
+        },
+        {
+          "text": "impacto ambiental das enchentes"
+        },
+        {
+          "text": "impactos climáticos"
+        },
+        {
+          "text": "mudanças climáticas"
+        },
+        {
+          "text": "opção 5"
+        },
+        {
+          "text": "problemas causados pelas chuvas intensas"
+        },
+        {
+          "text": "quais os impactos das queimadas"
+        }
+      ],
+      "description": "Usuário quer saber sobre impactos ambientais de chuvas e queimadas"
+    },
+    {
+      "intent": "previsao_tempo",
+      "examples": [
+        {
+          "text": "3"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "clima para os próximos dias"
+        },
+        {
+          "text": "como será o clima amanhã"
+        },
+        {
+          "text": "como vai estar o tempo em São Paulo"
+        },
+        {
+          "text": "condições climáticas para hoje"
+        },
+        {
+          "text": "meteorologia para o Pantanal"
+        },
+        {
+          "text": "opção 3"
+        },
+        {
+          "text": "previsao"
+        },
+        {
+          "text": "previsão"
+        },
+        {
+          "text": "previsão do tempo para amanhã"
+        },
+        {
+          "text": "previsão meteorológica"
+        },
+        {
+          "text": "previsão para o final de semana"
+        },
+        {
+          "text": "quero previsão"
+        },
+        {
+          "text": "temperatura em Manaus"
+        },
+        {
+          "text": "tempo em Brasília"
+        },
+        {
+          "text": "tempo para esta semana"
+        },
+        {
+          "text": "vai fazer calor no Nordeste"
+        },
+        {
+          "text": "vai fazer frio na Região Sul"
+        }
+      ],
+      "description": "Usuário quer saber a previsão do tempo para uma região"
+    },
+    {
+      "intent": "voltar_menu",
+      "examples": [
+        {
+          "text": "0"
+        },
+        {
+          "text": "começar"
+        },
+        {
+          "text": "começar novamente"
+        },
+        {
+          "text": "home"
+        },
+        {
+          "text": "início"
+        },
+        {
+          "text": "ir para o começo"
+        },
+        {
+          "text": "ir para o menu"
+        },
+        {
+          "text": "menu"
+        },
+        {
+          "text": "menu inicial"
+        },
+        {
+          "text": "menu principal"
+        },
+        {
+          "text": "quero ver o menu de novo"
+        },
+        {
+          "text": "reiniciar"
+        },
+        {
+          "text": "retornar"
+        },
+        {
+          "text": "voltar"
+        },
+        {
+          "text": "voltar ao menu"
+        },
+        {
+          "text": "voltar para o início"
+        }
+      ],
+      "description": "Usuário quer voltar ao menu principal"
+    }
+  ],
+  "entities": [
+    {
+      "entity": "cidade",
+      "values": [
+        {
+          "type": "synonyms",
+          "value": "belem",
+          "synonyms": [
+            "Belem",
+            "Belém",
+            "capital do Pará"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "belo_horizonte",
+          "synonyms": [
+            "Belo Horizonte",
+            "BH",
+            "capital de MG"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "brasilia",
+          "synonyms": [
+            "Brasilia",
+            "Brasília",
+            "capital federal",
+            "DF",
+            "Distrito Federal"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "campinas",
+          "synonyms": [
+            "Campinas",
+            "Campinas SP"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "campo_grande",
+          "synonyms": [
+            "Campo Grande",
+            "capital do MS"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "cuiaba",
+          "synonyms": [
+            "capital de Mato Grosso",
+            "Cuiaba",
+            "Cuiabá"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "curitiba",
+          "synonyms": [
+            "capital do Paraná",
+            "Curitiba",
+            "CWB"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "florianopolis",
+          "synonyms": [
+            "capital de SC",
+            "Florianópolis",
+            "Floripa"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "fortaleza",
+          "synonyms": [
+            "capital do Ceará",
+            "FOR",
+            "Fortaleza"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "goiania",
+          "synonyms": [
+            "capital de Goiás",
+            "Goiânia"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "manaus",
+          "synonyms": [
+            "capital do Amazonas",
+            "Manaus"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "porto_alegre",
+          "synonyms": [
+            "capital gaúcha",
+            "POA",
+            "Porto Alegre"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "porto_velho",
+          "synonyms": [
+            "capital de RO",
+            "Porto Velho"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "recife",
+          "synonyms": [
+            "capital de Pernambuco",
+            "Recife"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "rio_de_janeiro_cidade",
+          "synonyms": [
+            "Cidade Maravilhosa",
+            "Rio",
+            "Rio de Janeiro",
+            "RJ capital"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "salvador",
+          "synonyms": [
+            "capital da Bahia",
+            "Salvador",
+            "SSA"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "sao_luis",
+          "synonyms": [
+            "capital do Maranhão",
+            "São Luis",
+            "São Luís"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "sao_paulo_capital",
+          "synonyms": [
+            "capital paulista",
+            "Sampa",
+            "São Paulo",
+            "SP capital"
+          ]
+        }
+      ],
+      "description": "Cidades monitoradas pela FloraTech"
+    },
+    {
+      "entity": "estado",
+      "values": [
+        {
+          "type": "synonyms",
+          "value": "amazonas",
+          "synonyms": [
+            "AM",
+            "Amazonas",
+            "estado do Amazonas"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "bahia",
+          "synonyms": [
+            "BA",
+            "Bahia",
+            "estado da Bahia"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "ceara",
+          "synonyms": [
+            "CE",
+            "Ceará"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "espirito_santo",
+          "synonyms": [
+            "ES",
+            "Espírito Santo"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "goias",
+          "synonyms": [
+            "GO",
+            "Goiás"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "maranhao",
+          "synonyms": [
+            "MA",
+            "Maranhão"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "mato_grosso",
+          "synonyms": [
+            "Mato Grosso",
+            "Mato Grosso do Sul",
+            "MS",
+            "MT"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "minas_gerais",
+          "synonyms": [
+            "estado de Minas",
+            "MG",
+            "Minas Gerais"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "para",
+          "synonyms": [
+            "estado do Pará",
+            "PA",
+            "Pará"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "parana",
+          "synonyms": [
+            "Paraná",
+            "PR"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "pernambuco",
+          "synonyms": [
+            "estado de Pernambuco",
+            "PE",
+            "Pernambuco"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "rio_de_janeiro",
+          "synonyms": [
+            "Rio de Janeiro",
+            "RJ"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "rio_grande_do_sul",
+          "synonyms": [
+            "gaúcho",
+            "Rio Grande do Sul",
+            "RS"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "rondonia",
+          "synonyms": [
+            "RO",
+            "Rondônia"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "roraima",
+          "synonyms": [
+            "Roraima",
+            "RR"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "santa_catarina",
+          "synonyms": [
+            "Santa Catarina",
+            "SC"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "sao_paulo",
+          "synonyms": [
+            "estado de São Paulo",
+            "estado de SP",
+            "São Paulo",
+            "SP"
+          ]
+        }
+      ],
+      "description": "Estados brasileiros"
+    },
+    {
+      "entity": "nivel_risco",
+      "values": [
+        {
+          "type": "synonyms",
+          "value": "alto",
+          "synonyms": [
+            "alerta",
+            "laranja",
+            "nível alto",
+            "risco alto",
+            "risco elevado"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "baixo",
+          "synonyms": [
+            "baixo risco",
+            "nível baixo",
+            "risco mínimo",
+            "sem risco",
+            "verde"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "critico",
+          "synonyms": [
+            "emergência",
+            "nível crítico",
+            "perigo",
+            "risco crítico",
+            "risco extremo",
+            "vermelho"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "moderado",
+          "synonyms": [
+            "amarelo",
+            "atenção",
+            "nível médio",
+            "risco médio",
+            "risco moderado"
+          ]
+        }
+      ],
+      "description": "Nível de risco ambiental"
+    },
+    {
+      "entity": "regiao",
+      "values": [
+        {
+          "type": "synonyms",
+          "value": "centro-oeste",
+          "synonyms": [
+            "Centro Oeste",
+            "CO",
+            "planalto central",
+            "Região Centro-Oeste"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "nordeste",
+          "synonyms": [
+            "NE",
+            "Nordeste do Brasil",
+            "Região Nordeste",
+            "semiárido"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "norte",
+          "synonyms": [
+            "Amazônia Legal",
+            "Norte do Brasil",
+            "região amazônica",
+            "Região Norte"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "sudeste",
+          "synonyms": [
+            "Região Sudeste",
+            "SE",
+            "Sudeste do Brasil"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "sul",
+          "synonyms": [
+            "estados do sul",
+            "Região Sul",
+            "região sulina",
+            "Sul do Brasil"
+          ]
+        }
+      ],
+      "description": "Regiões do Brasil monitoradas pela FloraTech"
+    },
+    {
+      "entity": "tipo_alerta",
+      "values": [
+        {
+          "type": "synonyms",
+          "value": "chuva_intensa",
+          "synonyms": [
+            "chuva forte",
+            "chuva pesada",
+            "chuva torrencial",
+            "dilúvio",
+            "precipitação intensa",
+            "tempestade"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "enchente",
+          "synonyms": [
+            "alagamento",
+            "cheia",
+            "enxurrada",
+            "inundação",
+            "transbordamento"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "queimada",
+          "synonyms": [
+            "foco de calor",
+            "fogo",
+            "incêndio",
+            "incêndio florestal",
+            "queima"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "seca",
+          "synonyms": [
+            "ausência de chuva",
+            "déficit hídrico",
+            "estiagem",
+            "falta de chuva",
+            "período seco"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "vendaval",
+          "synonyms": [
+            "ciclone extratropical",
+            "rajada de vento",
+            "tempestade de vento",
+            "vento forte"
+          ]
+        }
+      ],
+      "description": "Tipo de alerta ambiental emitido"
+    }
+  ],
+  "metadata": {
+    "api_version": {
+      "major_version": "v2",
+      "minor_version": "2018-11-08"
+    }
+  },
+  "dialog_nodes": [
+    {
+      "type": "standard",
+      "title": "Ajuda",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🆘 Central de Ajuda — FloraTechBot\n\nSou o assistente da FloraTech — uma startup que usa dados de satélites para monitorar o meio ambiente brasileiro! 🛰️\n\n⚙️ Como usar:\n• Digite o nome de uma **região** ou **cidade**\n• Ou escolha uma das opções numeradas do menu\n• Ou simplesmente descreva o que precisa!\n\n❓ Exemplos de perguntas:\n💬 \"Como está a chuva em Manaus?\"\n💬 \"Tem queimadas no Pantanal?\"\n💬 \"Dicas para evitar incêndios\"\n💬 \"Quais os impactos das queimadas?\"\n\n⌨️ Comandos úteis:\n• \"0️⃣ Menu\"  —  Ver todas as opções\n• \"4️⃣ Dicas\"  —  Ver dicas ambientais\n\n👉 Digite\"0️⃣ Menu\" para começar!"
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "conditions": "#ajuda || input.text == '6'",
+      "dialog_node": "ajuda_node",
+      "previous_sibling": "impactos_ambientais_node"
+    },
+    {
+      "type": "standard",
+      "title": "Boas Vindas",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🛰️ Olá! Bem-vindo(a) ao *FloraTechBot*!\n\nTransformamos dados reais de satélites do *INPE* em alertas simples para produtores rurais. 🌎\n\n🌿 Como posso te ajudar?\n\n1️⃣ — Consultar chuvas por região\n2️⃣ — Alertas de queimadas\n3️⃣ — Previsão do tempo\n4️⃣ — Dicas de prevenção\n5️⃣ — Impactos ambientais\n6️⃣ — Ajuda\n\nDigite o *número* ou o nome do que deseja 👇"
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "next_step": {
+        "behavior": "get_user_input"
+      },
+      "conditions": "#voltar_menu || welcome",
+      "dialog_node": "boas_vindas"
+    },
+    {
+      "type": "standard",
+      "title": "Chuva – Centro-Oeste",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🌧️ *Dados de Chuva — Região Centro-Oeste*\n📡 Landsat-9 / INPE\n\n• Precipitação média: *60 mm/mês*\n• Dias sem chuva (30d): *18 dias*\n• Score de risco: 🟠 *Moderado-Alto*\n\n🌆 *Capitais e cidades principais:*\n• Brasília (DF): 55 mm/mês — 🟠 Moderado-Alto\n• Cuiabá (MT): 50 mm/mês — 🟠 Moderado-Alto\n• Goiânia (GO): 65 mm/mês — 🟡 Moderado\n• Campo Grande (MS): 70 mm/mês — 🟡 Moderado\n\n⚠️ Estiagem entre mai–set aumenta risco de queimadas no Cerrado e Pantanal.\n\n―――――――――――――――\nDigite *menu* para voltar ao início ou *tchau* para encerrar."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "consultar_chuva_node",
+      "conditions": "input.text == '5' || @regiao:centro-oeste || input.text.contains('centro')",
+      "dialog_node": "chuva_centro_oeste",
+      "previous_sibling": "chuva_norte"
+    },
+    {
+      "type": "standard",
+      "title": "Chuva – Nordeste",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🌧️ *Dados de Chuva — Região Nordeste*\n📡 GOES-16 / INPE\n\n• Precipitação média: *30 mm/mês*\n• Dias sem chuva (30d): *22 dias*\n• Score de risco: 🔴 *Alto*\n\n🌆 *Capitais e cidades principais:*\n• Recife (PE): 55 mm/mês — 🟠 Moderado-Alto\n• Salvador (BA): 48 mm/mês — 🟠 Moderado-Alto\n• Fortaleza (CE): 25 mm/mês — 🔴 Alto\n• São Luís (MA): 40 mm/mês — 🟠 Moderado-Alto\n\n⚠️ Seca prolongada no semiárido. Monitore sua reserva hídrica com atenção.\n\n―――――――――――――――\nDigite *menu* para voltar ao início ou *tchau* para encerrar."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "consultar_chuva_node",
+      "conditions": "input.text == '3' || @regiao:nordeste || input.text.contains('nordeste')",
+      "dialog_node": "chuva_nordeste",
+      "previous_sibling": "chuva_sudeste"
+    },
+    {
+      "type": "standard",
+      "title": "Chuva – Norte",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🌧️ *Dados de Chuva — Região Norte / Amazônia*\n📡 INPE / NASA FIRMS\n\n• Precipitação média: *240 mm/mês*\n• Dias sem chuva (30d): *3 dias*\n• Score de risco: 🟢 *Baixo*\n\n🌆 *Capitais e cidades principais:*\n• Manaus (AM): 220 mm/mês — 🟢 Baixo\n• Belém (PA): 260 mm/mês — 🟢 Baixo\n• Porto Velho (RO): 200 mm/mês — 🟢 Baixo\n\nAlto volume de chuvas. Risco de enchentes em áreas de várzea próximas aos rios.\n\n―――――――――――――――\nDigite *menu* para voltar ao início ou *tchau* para encerrar."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "consultar_chuva_node",
+      "conditions": "input.text == '4' || @regiao:norte || input.text.contains('norte')",
+      "dialog_node": "chuva_norte",
+      "previous_sibling": "chuva_nordeste"
+    },
+    {
+      "type": "standard",
+      "title": "Chuva – Sudeste",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🌧️ *Dados de Chuva — Região Sudeste*\n📡 Sentinel-2 / GOES-16\n\n• Precipitação média: *85 mm/mês*\n• Dias sem chuva (30d): *12 dias*\n• Score de risco: 🟡 *Moderado*\n\n🌆 *Capitais e cidades principais:*\n• São Paulo (SP): 80 mm/mês — 🟡 Moderado\n• Campinas (SP): 75 mm/mês — 🟡 Moderado\n• Belo Horizonte (MG): 90 mm/mês — 🟡 Moderado\n• Rio de Janeiro (RJ): 95 mm/mês — 🟡 Moderado\n\nChuvas intensas entre nov–mar. Risco de alagamentos nas capitais.\n\n―――――――――――――――\nDigite *menu* para voltar ao início ou *tchau* para encerrar."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "consultar_chuva_node",
+      "conditions": "input.text == '2' || @regiao:sudeste || input.text.contains('sudeste')",
+      "dialog_node": "chuva_sudeste",
+      "previous_sibling": "chuva_sul"
+    },
+    {
+      "type": "standard",
+      "title": "Chuva – Sul",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🌧️ *Dados de Chuva — Região Sul*\n📡 GOES-16 / INMET\n\n• Precipitação média: *130 mm/mês*\n• Dias sem chuva (30d): *8 dias*\n• Score de risco: 🟢 *Baixo*\n\n🌆 *Capitais:*\n• Porto Alegre (RS): 118 mm/mês — 🟢 Baixo\n• Curitiba (PR): 140 mm/mês — 🟢 Baixo\n• Florianópolis (SC): 152 mm/mês — 🟢 Baixo\n\nChuvas bem distribuídas. Atenção a vendavais entre jun–ago.\n\n―――――――――――――――\nDigite *menu* para voltar ao início ou *tchau* para encerrar."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "consultar_chuva_node",
+      "conditions": "input.text == '1' || @regiao:sul || input.text.contains('sul')",
+      "dialog_node": "chuva_sul"
+    },
+    {
+      "type": "standard",
+      "title": "Consultar Chuva",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🌧️ Ótimo! Vou buscar os dados de chuva via satélite INPE!\n\n🌧️ Qual região deseja consultar?\n\n1️⃣ — Sul\n2️⃣ — Sudeste\n3️⃣ — Nordeste\n4️⃣ — Norte\n5️⃣ — Centro-Oeste\n\nDigite o *número* ou o nome da região 👇"
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "next_step": {
+        "behavior": "get_user_input"
+      },
+      "conditions": "#consultar_chuva || input.text == '1'",
+      "dialog_node": "consultar_chuva_node",
+      "previous_sibling": "boas_vindas"
+    },
+    {
+      "type": "standard",
+      "title": "Consultar Queimadas",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🔥 Vou verificar os alertas de queimadas via satélite!\n\n🔥 Qual região deseja consultar?\n\n1️⃣ — Sul\n2️⃣ — Sudeste\n3️⃣ — Nordeste\n4️⃣ — Norte\n5️⃣ — Centro-Oeste\n\nDigite o *número* ou o nome da região 👇"
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "next_step": {
+        "behavior": "get_user_input"
+      },
+      "conditions": "#consultar_queimadas || input.text == '2'",
+      "dialog_node": "consultar_queimadas_node",
+      "previous_sibling": "consultar_chuva_node"
+    },
+    {
+      "type": "standard",
+      "title": "Encerrar conversa",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "Obrigado por usar o FloraTechBot! 🌱\n\n🌿 Até logo! Foi um prazer te ajudar a monitorar o meio ambiente! 🌎\n\nA FloraTech continua monitorando o Brasil por você via satélite. Até a próxima! 🛰️👋"
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "conditions": "#despedida",
+      "dialog_node": "despedida_node",
+      "previous_sibling": "ajuda_node"
+    },
+    {
+      "type": "standard",
+      "title": "Dicas Economia de Água",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "💧 Dicas de Economia de Água\n\n✅ Feche a torneira ao escovar os dentes (economiza até 12L)\n✅ Tome banhos de no máximo 5 minutos\n✅ Reutilize água da chuva para regar plantas\n✅ Verifique e conserte vazamentos (um pingo por segundo = 46L/dia)\n✅ Use a máquina de lavar com carga completa\n✅ Lave a calçada com vassoura, não com mangueira\n✅ Instale torneiras com arejadores\n✅ Plante vegetação nativa que demanda menos irrigação\n\n🌍 _A água é um recurso finito. Cada gota conta!_\n\n🌿 Deseja mais dicas? Digite \"4️⃣ Dicas\"\n👉 Digite \"0️⃣ Menu\" para voltar ao início"
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "dicas_prevencao_node",
+      "conditions": "input.text == '1'",
+      "dialog_node": "dicas_agua"
+    },
+    {
+      "type": "standard",
+      "title": "Dicas Clima Extremo",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "⛈️ Cuidados com Clima Extremo\n\n🌧️ Em caso de chuvas intensas:\n• Fique longe de áreas de alagamento\n• Não atravesse ruas alagadas (mesmo a pé)\n• Desligue aparelhos elétricos\n• Tenha kit de emergência em casa\n• Siga rotas de fuga da sua cidade\n\n☀️ Em ondas de calor / seca:\n• Beba pelo menos 2L de água por dia\n• Evite exposição solar entre 10h-16h\n• Use roupas claras e leves\n• Verifique o bem-estar de idosos e crianças\n• Reduza atividades físicas ao ar livre\n\n📞 Contatos de emergência:\n• Defesa Civil: 199\n• Bombeiros: 193\n• SAMU: 192\n\n🌿 Deseja mais dicas? Digite \"4️⃣ Dicas\"\n👉 Digite \"0️⃣ Menu\" para voltar ao início"
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "dicas_prevencao_node",
+      "conditions": "input.text == '3'",
+      "dialog_node": "dicas_clima_extremo",
+      "previous_sibling": "dicas_queimadas_prev"
+    },
+    {
+      "type": "standard",
+      "title": "Dicas de Prevenção",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🌿 *Dicas de Prevenção Ambiental — FloraTech*\n\n🌿 Qual tema deseja ver?\n\n1️⃣ — Economia de água\n2️⃣ — Prevenção de queimadas\n3️⃣ — Cuidados com clima extremo\n\nDigite o *número* 👇"
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "next_step": {
+        "behavior": "get_user_input"
+      },
+      "conditions": "#dicas_prevencao || input.text == '4'",
+      "digress_in": "does_not_return",
+      "dialog_node": "dicas_prevencao_node",
+      "previous_sibling": "previsao_tempo_node"
+    },
+    {
+      "type": "standard",
+      "title": "Dicas Prevenção Queimadas",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🔥 Como Evitar Queimadas\n\n🚫 Nunca faça:\n• Queimadas para limpar terrenos (é crime ambiental!)\n• Jogar bitucas de cigarro em locais com vegetação\n• Fazer fogueiras em áreas de mata ou cerrado\n• Deixar lixo em áreas verdes (pode gerar calor)\n\n✅ Boas práticas:\n• Denuncie focos de incêndio: 193 (Bombeiros)\n• Denuncie queimadas ilegais: 0800-61-8080 (IBAMA)\n• Mantenha aceiros em propriedades rurais\n• Monitore sua propriedade em época de seca\n• Use o app FloraTech para alertas em tempo real\n\n📱 _Baixe nosso app e receba alertas satelitais!_\n\n🌿 Deseja mais dicas? Digite \"4️⃣ Dicas\"\n👉 Digite \"0️⃣ Menu\" para voltar ao início"
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "dicas_prevencao_node",
+      "conditions": "input.text == '2'",
+      "dialog_node": "dicas_queimadas_prev",
+      "previous_sibling": "dicas_agua"
+    },
+    {
+      "type": "standard",
+      "title": "Não Entendi",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🤔 Não entendi muito bem...\n\nTente digitar o *número* de uma opção ou o nome de uma *região*.\n\n🌿 Como posso te ajudar?\n\n1️⃣ — Consultar chuvas por região\n2️⃣ — Alertas de queimadas\n3️⃣ — Previsão do tempo\n4️⃣ — Dicas de prevenção\n5️⃣ — Impactos ambientais\n6️⃣ — Ajuda\n\nDigite o *número* ou o nome do que deseja 👇"
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "conditions": "anything_else",
+      "dialog_node": "fallback_node",
+      "previous_sibling": "despedida_node"
+    },
+    {
+      "type": "standard",
+      "title": "Impactos Ambientais",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🌍 Impactos Ambientais — FloraTech\n\n🔥 Impactos das Queimadas:\n• Destruição de biodiversidade (flora e fauna)\n• Emissão de CO₂ e gases do efeito estufa\n• Degradação da qualidade do ar (partículas PM2.5)\n• Perda de solo fértil e aumento da erosão\n• Comprometimento das nascentes d'água\n• Impactos na saúde respiratória das populações\n• Alteração do regime de chuvas regionais\n\n🌧️ Impactos das Chuvas Extremas:\n• Deslizamentos e desmoronamentos\n• Inundações e perdas humanas\n• Contaminação de aquíferos\n• Erosão acelerada do solo\n• Danos à infraestrutura e moradia\n• Proliferação de doenças (leptospirose, dengue)\n\n🛰️ _A FloraTech monitora todos esses fatores via satélite para apoiar decisões de gestão ambiental.\n\n🌱 Juntos podemos proteger o Brasil! 💚\n\n👉 Digite \"0️⃣ Menu\" para voltar ao início"
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "conditions": "#impactos_ambientais || input.text == '5'",
+      "dialog_node": "impactos_ambientais_node",
+      "previous_sibling": "dicas_prevencao_node"
+    },
+    {
+      "type": "standard",
+      "title": "Previsão – Centro-Oeste",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🌤️ *Previsão — Região Centro-Oeste (próximos 3 dias)*\n📡 CPTEC-INPE / INMET\n\n☀️ *Hoje:* Sol forte e seco, 24°C — 33°C\n☀️ *Amanhã:* Sol com poucas nuvens, 25°C — 34°C\n⛅ *Depois de amanhã:* Nublado à tarde, 23°C — 31°C\n\n🌆 *Capitais:*\n• Brasília: 20°C / 28°C — sol e vento\n• Cuiabá: 25°C / 36°C — calor intenso ⚠️\n• Goiânia: 22°C / 31°C — sol forte\n• Campo Grande: 21°C / 30°C — sol com nuvens\n\n💨 Vento: 20–30 km/h | Umidade: 30% ⚠️ Risco de incêndios elevado!\n\n―――――――――――――――\nDigite *menu* para voltar ao início ou *tchau* para encerrar."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "previsao_tempo_node",
+      "conditions": "input.text == '5' || @regiao:centro-oeste || input.text.contains('centro')",
+      "dialog_node": "prev_centro_oeste",
+      "previous_sibling": "prev_norte"
+    },
+    {
+      "type": "standard",
+      "title": "Previsão do Tempo",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🌤️ *Previsão Meteorológica — FloraTech*\n📡 Dados via GOES-16 / INMET / CPTEC-INPE\n\n🌤️ Qual região deseja consultar?\n\n1️⃣ — Sul\n2️⃣ — Sudeste\n3️⃣ — Nordeste\n4️⃣ — Norte\n5️⃣ — Centro-Oeste\n\nDigite o *número* ou o nome da região 👇"
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "next_step": {
+        "behavior": "get_user_input"
+      },
+      "conditions": "#previsao_tempo || input.text == '3'",
+      "dialog_node": "previsao_tempo_node",
+      "previous_sibling": "consultar_queimadas_node"
+    },
+    {
+      "type": "standard",
+      "title": "Previsão – Nordeste",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🌤️ *Previsão — Região Nordeste (próximos 3 dias)*\n📡 CPTEC-INPE / GOES-16\n\n☀️ *Hoje:* Sol forte, 28°C — 35°C\n☀️ *Amanhã:* Sol forte e seco, 29°C — 36°C\n⛅ *Depois de amanhã:* Sol com nuvens, 27°C — 34°C\n\n🌆 *Capitais:*\n• Fortaleza: 27°C / 33°C — sol e brisa\n• Recife: 25°C / 31°C — sol com nuvens\n• Salvador: 26°C / 32°C — sol e calor\n• São Luís: 28°C / 34°C — sol forte\n\n💨 Vento: 25–40 km/h | Umidade: 45% ⚠️ Atenção à baixa umidade!\n\n―――――――――――――――\nDigite *menu* para voltar ao início ou *tchau* para encerrar."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "previsao_tempo_node",
+      "conditions": "input.text == '3' || @regiao:nordeste || input.text.contains('nordeste')",
+      "dialog_node": "prev_nordeste",
+      "previous_sibling": "prev_sudeste"
+    },
+    {
+      "type": "standard",
+      "title": "Previsão – Norte",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🌤️ *Previsão — Região Norte (próximos 3 dias)*\n📡 CPTEC-INPE / NASA\n\n🌧️ *Hoje:* Chuva intensa, 24°C — 30°C\n🌧️ *Amanhã:* Chuva forte à tarde, 23°C — 29°C\n⛅ *Depois de amanhã:* Nublado, 24°C — 31°C\n\n🌆 *Capitais:*\n• Manaus: 24°C / 30°C — chuva intensa\n• Belém: 25°C / 31°C — chuva à tarde\n• Porto Velho: 23°C / 29°C — nublado\n\n💨 Vento: 10–20 km/h | Umidade: 90% — Atenção a enchentes!\n\n―――――――――――――――\nDigite *menu* para voltar ao início ou *tchau* para encerrar."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "previsao_tempo_node",
+      "conditions": "input.text == '4' || @regiao:norte || input.text.contains('norte')",
+      "dialog_node": "prev_norte",
+      "previous_sibling": "prev_nordeste"
+    },
+    {
+      "type": "standard",
+      "title": "Previsão – Sudeste",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🌤️ *Previsão — Região Sudeste (próximos 3 dias)*\n📡 CPTEC-INPE / GOES-16\n\n⛅ *Hoje:* Nublado com possibilidade de chuva, 20°C — 28°C\n🌧️ *Amanhã:* Chuva à tarde, 19°C — 26°C\n🌤️ *Depois de amanhã:* Ensolarado, 21°C — 30°C\n\n🌆 *Capitais:*\n• São Paulo: 19°C / 27°C — chuva à tarde\n• Rio de Janeiro: 23°C / 31°C — sol e calor\n• Belo Horizonte: 20°C / 29°C — nublado\n\n💨 Vento: 15–25 km/h | Umidade: 68%\n\n―――――――――――――――\nDigite *menu* para voltar ao início ou *tchau* para encerrar."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "previsao_tempo_node",
+      "conditions": "input.text == '2' || @regiao:sudeste || input.text.contains('sudeste')",
+      "dialog_node": "prev_sudeste",
+      "previous_sibling": "prev_sul"
+    },
+    {
+      "type": "standard",
+      "title": "Previsão – Sul",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🌤️ *Previsão — Região Sul (próximos 3 dias)*\n📡 CPTEC-INPE / INMET\n\n☁️ *Hoje:* Parcialmente nublado, 18°C — 22°C\n🌧️ *Amanhã:* Chuva moderada, 16°C — 20°C\n🌤️ *Depois de amanhã:* Abertura de sol, 17°C — 23°C\n\n🌆 *Capitais:*\n• Porto Alegre: 17°C / 23°C — chuva amanhã\n• Curitiba: 14°C / 20°C — nublado\n• Florianópolis: 18°C / 24°C — sol com nuvens\n\n💨 Vento: 20–35 km/h | Umidade: 75%\n\n―――――――――――――――\nDigite *menu* para voltar ao início ou *tchau* para encerrar."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "previsao_tempo_node",
+      "conditions": "input.text == '1' || @regiao:sul || input.text.contains('sul')",
+      "dialog_node": "prev_sul"
+    },
+    {
+      "type": "standard",
+      "title": "Queimadas – Centro-Oeste",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🔥 *Alertas de Queimadas — Centro-Oeste / Pantanal / Cerrado*\n📡 NASA FIRMS / INPE QUEIMADAS\n\n• Focos ativos (7d): *142 focos*\n• Área afetada estimada: *38.000 ha*\n• Score de risco: 🔴 *Alto*\n\n🌆 *Estados e biomas:*\n• Mato Grosso (MT) — Pantanal: 85 focos — 🔴 Alto\n• Goiás (GO) — Cerrado: 34 focos — 🟠 Moderado-Alto\n• Mato Grosso do Sul (MS): 23 focos — 🟠 Moderado-Alto\n• Brasília (DF): 0 focos — 🟢 Baixo\n\n⚠️ Período crítico no Pantanal. Acione Bombeiros se necessário: *193*\n\n―――――――――――――――\nDigite *menu* para voltar ao início ou *tchau* para encerrar."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "consultar_queimadas_node",
+      "conditions": "input.text == '5' || @regiao:centro-oeste || input.text.contains('centro')",
+      "dialog_node": "queimada_centro_oeste",
+      "previous_sibling": "queimada_norte"
+    },
+    {
+      "type": "standard",
+      "title": "Queimadas – Nordeste",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🔥 *Alertas de Queimadas — Região Nordeste*\n📡 INPE / Aqua-MODIS\n\n• Focos ativos (7d): *76 focos*\n• Área afetada estimada: *18.500 ha*\n• Score de risco: 🟠 *Moderado-Alto*\n\n🌆 *Estados:*\n• Maranhão (MA): 28 focos — 🟠 Moderado-Alto\n• Bahia (BA): 22 focos — 🟠 Moderado-Alto\n• Piauí (PI): 16 focos — 🟡 Moderado\n• Pernambuco (PE): 10 focos — 🟡 Moderado\n\n⚠️ Seca prolongada eleva o risco. Evite qualquer tipo de queima.\n\n―――――――――――――――\nDigite *menu* para voltar ao início ou *tchau* para encerrar."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "consultar_queimadas_node",
+      "conditions": "input.text == '3' || @regiao:nordeste || input.text.contains('nordeste')",
+      "dialog_node": "queimada_nordeste",
+      "previous_sibling": "queimada_sudeste"
+    },
+    {
+      "type": "standard",
+      "title": "Queimadas – Norte / Amazônia",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🔥 *Alertas de Queimadas — Norte / Amazônia*\n📡 INPE DETER / NASA VIIRS\n\n• Focos ativos (7d): *318 focos*\n• Área monitorada pelo DETER: *12.400 km²*\n• Score de risco: 🔴 *Crítico*\n\n🌆 *Estados:*\n• Pará (PA): 142 focos — 🔴 Crítico\n• Amazonas (AM): 98 focos — 🔴 Alto\n• Rondônia (RO): 52 focos — 🔴 Alto\n• Roraima (RR): 26 focos — 🟠 Moderado-Alto\n\n⚠️ Situação crítica. Reporte focos: *0800-061-8001* ou app Queimadas INPE.\n\n―――――――――――――――\nDigite *menu* para voltar ao início ou *tchau* para encerrar."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "consultar_queimadas_node",
+      "conditions": "input.text == '4' || @regiao:norte || input.text.contains('norte')",
+      "dialog_node": "queimada_norte",
+      "previous_sibling": "queimada_nordeste"
+    },
+    {
+      "type": "standard",
+      "title": "Queimadas – Sudeste",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🔥 *Alertas de Queimadas — Região Sudeste*\n📡 INPE / GOES-16\n\n• Focos ativos (7d): *34 focos*\n• Área afetada estimada: *8.200 ha*\n• Score de risco: 🟡 *Moderado*\n\n🌆 *Estados:*\n• Minas Gerais (MG): 18 focos — 🟡 Moderado\n• São Paulo (SP): 10 focos — 🟡 Moderado\n• Rio de Janeiro (RJ): 6 focos — 🟢 Baixo\n\nMantenha aceiros limpos. Em caso de fogo: *193*\n\n―――――――――――――――\nDigite *menu* para voltar ao início ou *tchau* para encerrar."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "consultar_queimadas_node",
+      "conditions": "input.text == '2' || @regiao:sudeste || input.text.contains('sudeste')",
+      "dialog_node": "queimada_sudeste",
+      "previous_sibling": "queimada_sul"
+    },
+    {
+      "type": "standard",
+      "title": "Queimadas – Sul",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "🔥 *Alertas de Queimadas — Região Sul*\n📡 INPE / GOES-16\n\n• Focos ativos (7d): *12 focos*\n• Área afetada estimada: *2.100 ha*\n• Score de risco: 🟢 *Baixo*\n\n🌆 *Estados:*\n• Paraná (PR): 5 focos — 🟢 Baixo\n• Santa Catarina (SC): 4 focos — 🟢 Baixo\n• Rio Grande do Sul (RS): 3 focos — 🟢 Baixo\n\nSituação estável. Continue monitorando pelo FloraTechBot.\n\n―――――――――――――――\nDigite *menu* para voltar ao início ou *tchau* para encerrar."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "consultar_queimadas_node",
+      "conditions": "input.text == '1' || @regiao:sul || input.text.contains('sul')",
+      "dialog_node": "queimada_sul"
+    }
+  ],
+  "counterexamples": [],
+  "learning_opt_out": false,
+  "language": "pt-br",
+  "description": "Chatbot da FloraTech para consulta de chuvas, queimadas e dados ambientais por região. Global Solution FIAP - AI & Chatbot",
+  "name": "FloraTechBot-dialog"
+}
